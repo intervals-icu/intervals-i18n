@@ -2946,6 +2946,7 @@
   "share_events_blurb": "Mindenkivel megoszthatja saját versenyeit és tervezett edzéseit, csak kattintson az eseményre a naptárában, és válassza a \"Megosztás\" lehetőséget.",
   "share_folder_with_athletes": "Oszd meg a {name} sportolókkal",
   "share_image_unsupported_browser": "Úgy tűnik, hogy a böngészője nem támogatja a kép rögzítését. Kérjük, próbálja meg Chrome-ot vagy Firefox-ot.",
+  "share_image_unsupported_ios": "A képernyőképek iOS-en még nem érhetők el. Hamarosan támogatottak lesznek.",
   "share_plans_folders_profile_blurb": "A terveket és mappákat mindenkivel megoszthatod a profiloldaladon",
   "share_screenshot_blurb": "Ossza meg a képernyőképet a Strava-n vagy töltsd le",
   "Shared": "megosztott",

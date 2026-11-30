@@ -2946,6 +2946,7 @@
   "share_events_blurb": "您可以与所有人分享您自己的比赛和计划的锻炼，只需单击日历上的活动并选择“共享”",
   "share_folder_with_athletes": "与运动员分享 {name} ",
   "share_image_unsupported_browser": "似乎您的浏览器不支持图像捕获。请尝试使用Chrome或Firefox。",
+  "share_image_unsupported_ios": "iOS 暂不支持截图功能，即将推出。",
   "share_plans_folders_profile_blurb": "您可以在个人资料页面上与所有人共享计划和文件夹",
   "share_screenshot_blurb": "在 Strava 上分享截图或下载",
   "Shared": "共享",

@@ -2946,6 +2946,7 @@
   "share_events_blurb": "Du kan dela dina egna tävlingar och planerade pass med alla. Klicka bara på händelsen i kalendern och välj \"Dela\"",
   "share_folder_with_athletes": "Dela {name} med atleter",
   "share_image_unsupported_browser": "Din webbläsare verkar inte kunna ta skärmbilder. Prova Chrome eller Firefox.",
+  "share_image_unsupported_ios": "Skärmbilder är inte tillgängliga på iOS än. De kommer att stödjas snart.",
   "share_plans_folders_profile_blurb": "Du kan dela planer och mappar med alla på din profilsida",
   "share_screenshot_blurb": "Dela skärmbild på Strava eller ladda ned",
   "Shared": "Delad",

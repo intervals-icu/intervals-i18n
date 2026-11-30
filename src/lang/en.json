@@ -2949,6 +2949,7 @@
   "share_events_blurb": "You can share your own races and planned workouts with everyone, just click the event on your calendar and choose \"Share\"",
   "share_folder_with_athletes": "Share {name} With Athletes",
   "share_image_unsupported_browser": "It seems your browser does not support image capture. Please try Chrome or Firefox.",
+  "share_image_unsupported_ios": "Screenshots are not available on iOS yet. They will be supported soon.",
   "share_plans_folders_profile_blurb": "You can share plans and folders with everyone on your profile page",
   "share_screenshot_blurb": "Share screenshot on Strava or download",
   "Shared": "Shared",

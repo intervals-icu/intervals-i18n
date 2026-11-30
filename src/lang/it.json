@@ -2946,6 +2946,7 @@
   "share_events_blurb": "Puoi condividere le tue gare e gli allenamenti pianificati con tutti, basta fare clic sull'evento nel tuo calendario e scegliere \"Condividi\"",
   "share_folder_with_athletes": "Condividi {name} con gli atleti",
   "share_image_unsupported_browser": "Sembra che il tuo browser non supporti la cattura dell'immagine. Si prega di provare con Chrome o Firefox.",
+  "share_image_unsupported_ios": "Gli screenshot non sono ancora disponibili su iOS. Saranno supportati a breve.",
   "share_plans_folders_profile_blurb": "Puoi condividere piani e cartelle con tutti nella pagina del tuo profilo",
   "share_screenshot_blurb": "Condividi screenshot su Strava o scarica",
   "Shared": "Condivisa",

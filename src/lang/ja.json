@@ -2946,6 +2946,7 @@
   "share_events_blurb": "自分のレースや計画したワークアウトをみんなと共有できます。カレンダー上のイベントをクリックして「共有」を選択するだけです。",
   "share_folder_with_athletes": "{name} をアスリートと共有する",
   "share_image_unsupported_browser": "お使いのブラウザは画像キャプチャをサポートしていないようです。Chrome または Firefox をお試しください。",
+  "share_image_unsupported_ios": "スクリーンショットは iOS ではまだご利用いただけません。近日中に対応予定です。",
   "share_plans_folders_profile_blurb": "プロフィールページで、プランやフォルダを誰とでも共有できます。",
   "share_screenshot_blurb": "Stravaでスクリーンショットを共有するかダウンロードする",
   "Shared": "共有",

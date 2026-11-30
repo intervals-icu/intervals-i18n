@@ -2946,6 +2946,7 @@
   "share_events_blurb": "Voit jakaa omat kilpailusi ja suunnitellut harjoituksesi kaikkien kanssa, klikkaa vain tapahtumaa kalenterissasi ja valitse \"Jaa\"",
   "share_folder_with_athletes": "Jaa {name} urheilijoiden kanssa",
   "share_image_unsupported_browser": "Selaimesi ei näytä tukevan kuvan kaappausta. Kokeile Chromea tai Firefoxia.",
+  "share_image_unsupported_ios": "Kuvakaappaukset eivät ole vielä käytettävissä iOS:ssä. Tuki on tulossa pian.",
   "share_plans_folders_profile_blurb": "Voit jakaa suunnitelmat ja kansiot kaikkien kanssa profiilisivullasi",
   "share_screenshot_blurb": "Jaa kuvakaappaus Stravassa tai lataa",
   "Shared": "Jaettu",

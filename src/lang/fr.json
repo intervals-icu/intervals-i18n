@@ -2946,6 +2946,7 @@
   "share_events_blurb": "Vous pouvez partager vos propres courses et entraînements planifiés avec tout le monde, cliquez simplement sur l'événement sur votre calendrier et choisissez « Partager »",
   "share_folder_with_athletes": "Partagez {name} avec les athlètes",
   "share_image_unsupported_browser": "Il semble que votre navigateur ne prend pas en charge la capture d'image. Veuillez essayer sur Chrome ou Firefox.",
+  "share_image_unsupported_ios": "Les captures d'écran ne sont pas encore disponibles sur iOS. Elles seront bientôt prises en charge.",
   "share_plans_folders_profile_blurb": "Vous pouvez partager des plans et des dossiers avec tout le monde sur votre page de profil",
   "share_screenshot_blurb": "Partager la capture d'écran sur Strava ou la télécharger",
   "Shared": "Partagé",
