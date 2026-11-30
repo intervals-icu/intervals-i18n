@@ -1510,6 +1510,8 @@
   "Health Connect did not allow access": "Health Connect tillät inte åtkomst",
   "Health Connect is not installed on this phone, or needs an update": "Health Connect är inte installerat på den här telefonen eller behöver uppdateras",
   "healthconnect_confirm_disconnect": "Sluta synka välmående från Health Connect på den här telefonen? Health Connect behåller behörigheterna tills du tar bort dem i dess inställningar.",
+  "healthconnect_not_allowed": "Health Connect tillåter inte alla fält. Kontrollera Behörigheter.",
+  "healthconnect_sync_failed": "Den senaste synkningen misslyckades. Prova Synka nu.",
   "healthconnect_sync_result": "Ingen ny välmåendedata | Välmående uppdaterat för 1 dag | Välmående uppdaterat för {count} dagar",
   "healthconnect_timezone_note": "Välmåendedagar följer telefonens tidszon ({phone}), dina inställningar anger {tz}.",
   "Heart rate": "Puls",

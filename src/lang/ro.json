@@ -1510,6 +1510,8 @@
   "Health Connect did not allow access": "Health Connect nu a permis accesul",
   "Health Connect is not installed on this phone, or needs an update": "Health Connect nu este instalat pe acest telefon sau trebuie actualizat",
   "healthconnect_confirm_disconnect": "Oprești sincronizarea datelor de wellness din Health Connect pe acest telefon? Health Connect păstrează permisiunile până când le elimini din setările sale.",
+  "healthconnect_not_allowed": "Health Connect nu permite unele câmpuri. Verifică permisiunile.",
+  "healthconnect_sync_failed": "Ultima sincronizare a eșuat. Încearcă Sincronizează acum.",
   "healthconnect_sync_result": "Nicio dată nouă de wellness | Wellness actualizat pentru 1 zi | Wellness actualizat, zile: {count}",
   "healthconnect_timezone_note": "Zilele de wellness urmează fusul orar al acestui telefon ({phone}), setările tale indică {tz}.",
   "Heart rate": "Puls",

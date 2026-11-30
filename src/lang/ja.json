@@ -1510,6 +1510,8 @@
   "Health Connect did not allow access": "ヘルスコネクトがアクセスを許可しませんでした",
   "Health Connect is not installed on this phone, or needs an update": "このスマートフォンにヘルスコネクトがインストールされていないか、更新が必要です",
   "healthconnect_confirm_disconnect": "このスマートフォンでヘルスコネクトからのウェルネスの同期を停止しますか？ヘルスコネクトの設定で削除するまで、権限は保持されます。",
+  "healthconnect_not_allowed": "ヘルスコネクトが一部の項目を許可していません。権限を確認してください。",
+  "healthconnect_sync_failed": "前回の同期に失敗しました。「今すぐ同期」をお試しください。",
   "healthconnect_sync_result": "新しいウェルネスデータはありません | 1日分のウェルネスを更新しました | {count}日分のウェルネスを更新しました",
   "healthconnect_timezone_note": "ウェルネスの日付はこのスマートフォンのタイムゾーン（{phone}）に従います。設定のタイムゾーンは{tz}です。",
   "Heart rate": "心拍数",

@@ -1510,6 +1510,8 @@
   "Health Connect did not allow access": "Health Connect ei sallinut pääsyä",
   "Health Connect is not installed on this phone, or needs an update": "Health Connectia ei ole asennettu tähän puhelimeen tai se pitää päivittää",
   "healthconnect_confirm_disconnect": "Lopetetaanko hyvinvointitietojen synkronointi Health Connectista tässä puhelimessa? Health Connect säilyttää käyttöoikeudet, kunnes poistat ne sen asetuksista.",
+  "healthconnect_not_allowed": "Health Connect ei salli kaikkia kenttiä. Tarkista käyttöoikeudet.",
+  "healthconnect_sync_failed": "Viimeisin synkronointi epäonnistui. Kokeile Synkronoi nyt.",
   "healthconnect_sync_result": "Ei uusia hyvinvointitietoja | Hyvinvointitiedot päivitetty 1 päivältä | Hyvinvointitiedot päivitetty {count} päivältä",
   "healthconnect_timezone_note": "Hyvinvointipäivät seuraavat tämän puhelimen aikavyöhykettä ({phone}), asetuksissasi on {tz}.",
   "Heart rate": "Syke",

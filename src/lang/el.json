@@ -1510,6 +1510,8 @@
   "Health Connect did not allow access": "Το Health Connect δεν επέτρεψε την πρόσβαση",
   "Health Connect is not installed on this phone, or needs an update": "Το Health Connect δεν είναι εγκατεστημένο σε αυτό το τηλέφωνο ή χρειάζεται ενημέρωση",
   "healthconnect_confirm_disconnect": "Διακοπή συγχρονισμού ευεξίας από το Health Connect σε αυτό το τηλέφωνο; Το Health Connect διατηρεί τις άδειες μέχρι να τις αφαιρέσετε από τις ρυθμίσεις του.",
+  "healthconnect_not_allowed": "Το Health Connect δεν επιτρέπει ορισμένα πεδία. Ελέγξτε τις άδειες.",
+  "healthconnect_sync_failed": "Ο τελευταίος συγχρονισμός απέτυχε. Δοκιμάστε Συγχρονισμός τώρα.",
   "healthconnect_sync_result": "Δεν υπάρχουν νέα δεδομένα ευεξίας | Η ευεξία ενημερώθηκε για 1 ημέρα | Η ευεξία ενημερώθηκε για {count} ημέρες",
   "healthconnect_timezone_note": "Οι ημέρες ευεξίας ακολουθούν τη ζώνη ώρας αυτού του τηλεφώνου ({phone}), οι ρυθμίσεις σας ορίζουν {tz}.",
   "Heart rate": "Καρδιακός ρυθμός",

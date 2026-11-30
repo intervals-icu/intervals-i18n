@@ -1510,6 +1510,8 @@
   "Health Connect did not allow access": "A Health Connect nem engedélyezte a hozzáférést",
   "Health Connect is not installed on this phone, or needs an update": "A Health Connect nincs telepítve ezen a telefonon, vagy frissíteni kell",
   "healthconnect_confirm_disconnect": "Leállítod a wellness adatok szinkronizálását a Health Connectből ezen a telefonon? A Health Connect megtartja az engedélyeket, amíg el nem távolítod őket a beállításaiban.",
+  "healthconnect_not_allowed": "A Health Connect nem engedélyez minden mezőt. Ellenőrizd az engedélyeket.",
+  "healthconnect_sync_failed": "Az utolsó szinkronizálás nem sikerült. Próbáld a Szinkronizálás most gombot.",
   "healthconnect_sync_result": "Nincs új wellness adat | Wellness frissítve 1 napra | Wellness frissítve {count} napra",
   "healthconnect_timezone_note": "A wellness napok ennek a telefonnak az időzónáját követik ({phone}), a beállításaidban {tz} szerepel.",
   "Heart rate": "Pulzus",

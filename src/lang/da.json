@@ -1510,6 +1510,8 @@
   "Health Connect did not allow access": "Health Connect tillod ikke adgang",
   "Health Connect is not installed on this phone, or needs an update": "Health Connect er ikke installeret på denne telefon eller skal opdateres",
   "healthconnect_confirm_disconnect": "Stop synkronisering af wellness fra Health Connect på denne telefon? Health Connect beholder tilladelserne, indtil du fjerner dem i dens indstillinger.",
+  "healthconnect_not_allowed": "Health Connect tillader ikke alle felter. Tjek Tilladelser.",
+  "healthconnect_sync_failed": "Den seneste synkronisering mislykkedes. Prøv Synkroniser nu.",
   "healthconnect_sync_result": "Ingen nye wellness-data | Wellness opdateret for 1 dag | Wellness opdateret for {count} dage",
   "healthconnect_timezone_note": "Wellness-dage følger telefonens tidszone ({phone}), dine indstillinger angiver {tz}.",
   "Heart rate": "Puls",

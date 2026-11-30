@@ -1510,6 +1510,8 @@
   "Health Connect did not allow access": "Health Connect nepovolil přístup",
   "Health Connect is not installed on this phone, or needs an update": "Health Connect není v tomto telefonu nainstalován nebo potřebuje aktualizaci",
   "healthconnect_confirm_disconnect": "Ukončit synchronizaci wellness z Health Connect v tomto telefonu? Health Connect si oprávnění ponechá, dokud je neodeberete v jeho nastavení.",
+  "healthconnect_not_allowed": "Health Connect nepovoluje některá pole. Zkontrolujte oprávnění.",
+  "healthconnect_sync_failed": "Poslední synchronizace selhala. Zkuste Synchronizovat nyní.",
   "healthconnect_sync_result": "Žádná nová data o wellness | Wellness aktualizován za 1 den | Wellness aktualizován, počet dní: {count}",
   "healthconnect_timezone_note": "Dny wellness se řídí časovým pásmem tohoto telefonu ({phone}), ve vašem nastavení je {tz}.",
   "Heart rate": "Tepová frekvence",

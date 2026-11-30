@@ -1510,6 +1510,8 @@
   "Health Connect did not allow access": "Health Connect tidak mengizinkan akses",
   "Health Connect is not installed on this phone, or needs an update": "Health Connect belum terpasang di ponsel ini atau perlu diperbarui",
   "healthconnect_confirm_disconnect": "Berhenti menyinkronkan data kesehatan dari Health Connect di ponsel ini? Health Connect menyimpan izin sampai Anda menghapusnya di pengaturannya.",
+  "healthconnect_not_allowed": "Health Connect tidak mengizinkan beberapa kolom. Periksa izin.",
+  "healthconnect_sync_failed": "Sinkronisasi terakhir gagal. Coba Sinkronkan sekarang.",
   "healthconnect_sync_result": "Tidak ada data kesehatan baru | Kesehatan diperbarui untuk 1 hari | Kesehatan diperbarui untuk {count} hari",
   "healthconnect_timezone_note": "Hari kesehatan mengikuti zona waktu ponsel ini ({phone}), pengaturan Anda menyebut {tz}.",
   "Heart rate": "Denyut jantung",

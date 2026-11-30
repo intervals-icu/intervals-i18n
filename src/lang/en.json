@@ -1512,6 +1512,8 @@
   "Health Connect did not allow access": "Health Connect did not allow access",
   "Health Connect is not installed on this phone, or needs an update": "Health Connect is not installed on this phone, or needs an update",
   "healthconnect_confirm_disconnect": "Stop syncing wellness from Health Connect on this phone? Health Connect keeps the permissions until you remove them in its settings.",
+  "healthconnect_not_allowed": "Health Connect does not allow some of the fields. Check Permissions.",
+  "healthconnect_sync_failed": "The last sync failed. Try Sync now.",
   "healthconnect_sync_result": "No new wellness data | Updated wellness for 1 day | Updated wellness for {count} days",
   "healthconnect_timezone_note": "Wellness days follow this phone's timezone ({phone}), your settings say {tz}.",
   "Heart rate": "Heart rate",

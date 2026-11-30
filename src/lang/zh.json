@@ -1510,6 +1510,8 @@
   "Health Connect did not allow access": "Health Connect 未允许访问",
   "Health Connect is not installed on this phone, or needs an update": "此手机未安装 Health Connect，或需要更新",
   "healthconnect_confirm_disconnect": "停止在此手机上从 Health Connect 同步健康数据？在你于其设置中移除之前，Health Connect 会保留这些权限。",
+  "healthconnect_not_allowed": "Health Connect 不允许部分字段。请检查权限。",
+  "healthconnect_sync_failed": "上次同步失败。请尝试“立即同步”。",
   "healthconnect_sync_result": "没有新的健康数据 | 已更新 1 天的健康数据 | 已更新 {count} 天的健康数据",
   "healthconnect_timezone_note": "健康数据的日期按此手机的时区（{phone}）计算，你的设置中为 {tz}。",
   "Heart rate": "心率",

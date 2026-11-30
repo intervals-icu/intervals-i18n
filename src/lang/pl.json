@@ -1510,6 +1510,8 @@
   "Health Connect did not allow access": "Health Connect nie zezwolił na dostęp",
   "Health Connect is not installed on this phone, or needs an update": "Health Connect nie jest zainstalowany na tym telefonie lub wymaga aktualizacji",
   "healthconnect_confirm_disconnect": "Zatrzymać synchronizację danych kondycji z Health Connect na tym telefonie? Health Connect zachowa uprawnienia, dopóki nie usuniesz ich w jego ustawieniach.",
+  "healthconnect_not_allowed": "Health Connect nie zezwala na niektóre pola. Sprawdź uprawnienia.",
+  "healthconnect_sync_failed": "Ostatnia synchronizacja nie powiodła się. Spróbuj Synchronizuj teraz.",
   "healthconnect_sync_result": "Brak nowych danych kondycji | Zaktualizowano dane kondycji z 1 dnia | Zaktualizowano dane kondycji, liczba dni: {count}",
   "healthconnect_timezone_note": "Dni kondycji są liczone według strefy czasowej tego telefonu ({phone}), w ustawieniach masz {tz}.",
   "Heart rate": "Tętno",

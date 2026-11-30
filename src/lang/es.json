@@ -1510,6 +1510,8 @@
   "Health Connect did not allow access": "Health Connect no permitió el acceso",
   "Health Connect is not installed on this phone, or needs an update": "Health Connect no está instalado en este teléfono o necesita una actualización",
   "healthconnect_confirm_disconnect": "¿Dejar de sincronizar el bienestar desde Health Connect en este teléfono? Health Connect conserva los permisos hasta que los elimines en su configuración.",
+  "healthconnect_not_allowed": "Health Connect no permite algunos de los campos. Revisa los permisos.",
+  "healthconnect_sync_failed": "La última sincronización falló. Prueba Sincronizar ahora.",
   "healthconnect_sync_result": "No hay datos de bienestar nuevos | Bienestar actualizado para 1 día | Bienestar actualizado para {count} días",
   "healthconnect_timezone_note": "Los días de bienestar siguen la zona horaria de este teléfono ({phone}), tu configuración indica {tz}.",
   "Heart rate": "Ritmo cardiaco",

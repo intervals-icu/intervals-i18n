@@ -1510,6 +1510,8 @@
   "Health Connect did not allow access": "Health Connect не разрешил доступ",
   "Health Connect is not installed on this phone, or needs an update": "Health Connect не установлен на этом телефоне или требует обновления",
   "healthconnect_confirm_disconnect": "Прекратить синхронизацию самочувствия из Health Connect на этом телефоне? Health Connect сохранит разрешения, пока вы не удалите их в его настройках.",
+  "healthconnect_not_allowed": "Health Connect не разрешает некоторые поля. Проверьте разрешения.",
+  "healthconnect_sync_failed": "Последняя синхронизация не удалась. Попробуйте «Синхронизировать».",
   "healthconnect_sync_result": "Нет новых данных о самочувствии | Самочувствие обновлено за 1 день | Самочувствие обновлено, дней: {count}",
   "healthconnect_timezone_note": "Дни самочувствия считаются по часовому поясу этого телефона ({phone}), в ваших настройках указан {tz}.",
   "Heart rate": "Частота сердечных сокращений",

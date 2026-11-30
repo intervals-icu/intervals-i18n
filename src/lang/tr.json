@@ -1510,6 +1510,8 @@
   "Health Connect did not allow access": "Health Connect erişime izin vermedi",
   "Health Connect is not installed on this phone, or needs an update": "Health Connect bu telefonda yüklü değil veya güncellenmesi gerekiyor",
   "healthconnect_confirm_disconnect": "Bu telefonda Health Connect'ten iyilik hali eşitlemesi durdurulsun mu? Health Connect, siz ayarlarından kaldırana kadar izinleri korur.",
+  "healthconnect_not_allowed": "Health Connect bazı alanlara izin vermiyor. İzinleri kontrol edin.",
+  "healthconnect_sync_failed": "Son eşitleme başarısız oldu. Şimdi eşitle'yi deneyin.",
   "healthconnect_sync_result": "Yeni iyilik hali verisi yok | İyilik hali 1 gün için güncellendi | İyilik hali {count} gün için güncellendi",
   "healthconnect_timezone_note": "İyilik hali günleri bu telefonun saat dilimini ({phone}) izler, ayarlarınızda {tz} yazıyor.",
   "Heart rate": "Nabız",
