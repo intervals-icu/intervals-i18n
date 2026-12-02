@@ -301,6 +301,7 @@
   "Any manual interval edits will be undone": "Yapılan tüm manuel interval düzenlemeleri geri alınacak",
   "API Key": "API Anahtarı",
   "API Terms": "API Koşulları",
+  "api_key_accept_api_terms": "API anahtarınızı görmek veya oluşturmak için lütfen şunu kabul edin: {link}.",
   "api_key_blurb": "API anahtarın diğer uygulamaların Intervals.icu verilerine erişmesine izin verir. Dikkatli kullan! Anahtarın sızdırıldığını düşünüyorsan hemen temizle veya yeniden oluştur.",
   "api_key_copied": "API anahtarı panoya kopyalandı",
   "api_key_forum_links": "Intervals.icu  API’sini nasıl kullanacağın ve mevcut uç noktalar için <a href=\"https://forum.intervals.icu/t/api-access-to-intervals-icu/609\" target=\"_blank\"> bu forum gönderisi</a>ne bak",

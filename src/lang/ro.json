@@ -301,6 +301,7 @@
   "Any manual interval edits will be undone": "Orice modificare manuală a intervalului va fi anulată",
   "API Key": "Cheie API",
   "API Terms": "Termenii API",
+  "api_key_accept_api_terms": "Pentru a vedea sau genera cheia API, te rugăm să accepți următoarele: {link}.",
   "api_key_blurb": "Cheia ta API permite altor aplicații să acceseze datele tale Intervals.icu. Fii atent la ce faci cu ea! Dacă suspectezi că cheia ta a fost compromisă, șterge-o imediat sau regenereaz-o.",
   "api_key_copied": "Cheia API a fost copiată în clipboard",
   "api_key_forum_links": "Te rugăm să consulți <a href=\"https://forum.intervals.icu/t/api-access-to-intervals-icu/609\" target=\"_blank\">acest post de pe forum</a> pentru mai multe informații despre cum să folosești cheia pentru a apela Intervals.icu și endpoint-urile disponibile.",

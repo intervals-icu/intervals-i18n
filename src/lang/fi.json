@@ -301,6 +301,7 @@
   "Any manual interval edits will be undone": "Kaikki manuaaliset intervallimuutokset kumotaan",
   "API Key": "API-avain",
   "API Terms": "API-ehdot",
+  "api_key_accept_api_terms": "Hyväksy seuraavat nähdäksesi tai luodaksesi API-avaimesi: {link}.",
   "api_key_blurb": "API-avaimesi antaa muille sovelluksille pääsyn Intervals.icu-dataasi. Ole varovainen, mitä teet sen kanssa! Jos epäilet, että avain on saattanut joutua vääriin käsiin, poista tai luo se uudelleen välittömästi.",
   "api_key_copied": "API-avain on kopioitu leikepöydälle",
   "api_key_forum_links": "Katso <a href=\"https://forum.intervals.icu/t/api-access-to-intervals-icu/609\" target=\"_blank\">tämä foorumiviesti</a> saadaksesi lisätietoja siitä, miten avainta käytetään Intervals.icun kutsumiseen ja käytettävissä oleviin päätepisteisiin.",

@@ -301,6 +301,7 @@
   "Any manual interval edits will be undone": "Alle manuellen Intervallbearbeitungen werden rückgängig gemacht",
   "API Key": "API-Schlüssel",
   "API Terms": "API-Bedingungen",
+  "api_key_accept_api_terms": "Bitte stimme den {link} zu, um deinen API-Schlüssel anzuzeigen oder zu erstellen.",
   "api_key_blurb": "Dein API-Schlüssel ermöglicht anderen Anwendungen den Zugriff auf deine Intervals.icu-Daten. Sei vorsichtig, was Du damit tust! Wenn Du vermutest, dass Dein Schlüssel kompromittiert wurde, lösche oder generiere ihn sofort neu.",
   "api_key_copied": "API-Schlüssel wurde in die Zwischenablage kopiert",
   "api_key_forum_links": "Bitte sieh Dir <a href=\"https://forum.intervals.icu/t/api-access-to-intervals-icu/609\" target=\"_blank\">diesen Forenbeitrag</a> für weitere Informationen zur Verwendung des Schlüssels zum Aufrufen von Intervals.icu und zu verfügbaren Endpunkten an.",

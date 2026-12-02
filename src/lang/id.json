@@ -301,6 +301,7 @@
   "Any manual interval edits will be undone": "Pengeditan interval manual apa pun akan dibatalkan",
   "API Key": "Kunci API",
   "API Terms": "Ketentuan API",
+  "api_key_accept_api_terms": "Harap setujui {link} untuk melihat atau membuat kunci API Anda.",
   "api_key_blurb": "Kunci API Anda memungkinkan aplikasi lain mengakses data Intervals.icu Anda. Hati-hati dengan apa yang Anda lakukan dengannya! Jika Anda curiga bahwa kunci Anda mungkin telah disusupi, segera hapus atau buat ulang.",
   "api_key_copied": "Kunci API telah disalin ke papan klip",
   "api_key_forum_links": "Silakan lihat <a href=\"https://forum.intervals.icu/t/api-access-to-intervals-icu/609\" target=\"_blank\">posting forum ini</a> untuk informasi lebih lanjut tentang cara menggunakan kunci untuk memanggil Intervals.icu dan endpoint yang tersedia.",

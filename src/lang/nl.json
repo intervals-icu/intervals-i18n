@@ -301,6 +301,7 @@
   "Any manual interval edits will be undone": "Handmatige intervalbewerkingen worden ongedaan gemaakt",
   "API Key": "API sleutel",
   "API Terms": "API-voorwaarden",
+  "api_key_accept_api_terms": "Ga akkoord met de {link} om je API-sleutel te bekijken of te genereren.",
   "api_key_blurb": "Je API-sleutel geeft andere applicaties toegang tot je Intervals.icu-gegevens. Wees voorzichtig met wat je ermee doet! Als je vermoedt dat je sleutel is gecompromitteerd, wis of genereer deze dan onmiddellijk opnieuw.",
   "api_key_copied": "API-sleutel is gekopieerd naar het klembord",
   "api_key_forum_links": "Bekijk <a href=\"https://forum.intervals.icu/t/api-access-to-intervals-icu/609\" target=\"_blank\">deze forumpost</a> voor meer informatie over het gebruik van de sleutel om Intervals.icu aan te roepen en beschikbare eindpunten.",

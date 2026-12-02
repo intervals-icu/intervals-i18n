@@ -301,6 +301,7 @@
   "Any manual interval edits will be undone": "Minden manuális intervallum szerkesztése visszavonásra kerül",
   "API Key": "API kulcs",
   "API Terms": "API-feltételek",
+  "api_key_accept_api_terms": "Az API-kulcsod megtekintéséhez vagy létrehozásához fogadd el a következőket: {link}.",
   "api_key_blurb": "Az API kulcsod lehetővé teszi más alkalmazások számára, hogy hozzáférjenek az Intervals.icu adataidhoz. Légy óvatos, hogyan használod! Ha gyanítod, hogy a kulcsod kompromittálódott, azonnal töröld vagy generáld újra.",
   "api_key_copied": "Az API kulcs a vágólapra másolva.",
   "api_key_forum_links": "Kérjük, nézd meg <a href=\"https://forum.intervals.icu/t/api-access-to-intervals-icu/609\" target=\"_blank\">ezt a fórum bejegyzést</a>, hogy többet megtudj arról, hogyan használhatod a kulcsot az Intervals.icu hívásához és az elérhető végpontokról.",

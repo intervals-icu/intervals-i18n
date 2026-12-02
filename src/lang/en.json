@@ -301,6 +301,7 @@
   "Any manual interval edits will be undone": "Any manual interval edits will be undone",
   "API Key": "API Key",
   "API Terms": "API Terms",
+  "api_key_accept_api_terms": "Please accept the {link} to view or generate your API key.",
   "api_key_blurb": "Your API key allows other applications to access your Intervals.icu data. Be careful what you do with it! If you suspect that your key may have been compromised immediately clear or re-generate it.",
   "api_key_copied": "API key has been copied to the clipboard",
   "api_key_forum_links": "Please look at <a href=\"https://forum.intervals.icu/t/api-access-to-intervals-icu/609\" target=\"_blank\">this forum post</a> for more information on how to use the key to call Intervals.icu and available endpoints.",

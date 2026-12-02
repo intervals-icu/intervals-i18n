@@ -301,6 +301,7 @@
   "Any manual interval edits will be undone": "所有手动分段编辑将被撤销",
   "API Key": "API密钥",
   "API Terms": "API 条款",
+  "api_key_accept_api_terms": "请接受{link}以查看或生成您的 API 密钥。",
   "api_key_blurb": "您的 API 密钥允许其他应用程序访问您的 Intervals.icu 数据。请谨慎使用！如果您怀疑密钥可能已被泄露，请立即清除或重新生成。",
   "api_key_copied": "API 密钥已复制到剪贴板",
   "api_key_forum_links": "请查看<a href=\"https://forum.intervals.icu/t/api-access-to-intervals-icu/609\" target=\"_blank\">此论坛帖子</a>，了解如何使用密钥调用 Intervals.icu 及可用端点的更多信息。",

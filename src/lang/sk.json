@@ -301,6 +301,7 @@
   "Any manual interval edits will be undone": "Všetky manuálne úpravy intervalov sa vrátia",
   "API Key": "Kľúč API",
   "API Terms": "Podmienky API",
+  "api_key_accept_api_terms": "Ak chcete zobraziť alebo vygenerovať svoj kľúč API, prijmite dokument {link}.",
   "api_key_blurb": "Váš API kľúč umožňuje iným aplikáciám prístup k vašim údajom na Intervals.icu. Buďte opatrní, ako s ním naložíte! Ak máte podozrenie, že váš kľúč mohol byť kompromitovaný, okamžite ho vymažte alebo znovu vygenerujte.",
   "api_key_copied": "API kľúč bol skopírovaný do schránky",
   "api_key_forum_links": "Pre viac informácií o tom, ako používať kľúč na volanie Intervals.icu a dostupné koncové body, si pozrite <a href=\"https://forum.intervals.icu/t/api-access-to-intervals-icu/609\" target=\"_blank\">tento príspevok na fóre</a>.",

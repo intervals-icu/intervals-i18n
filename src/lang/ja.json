@@ -301,6 +301,7 @@
   "Any manual interval edits will be undone": "手動で行ったインターバル編集は取り消されます",
   "API Key": "APIキー",
   "API Terms": "API利用規約",
+  "api_key_accept_api_terms": "APIキーを表示または生成するには、{link}に同意してください。",
   "api_key_blurb": "あなたのAPIキーは、他のアプリケーションがあなたのIntervals.icuデータにアクセスすることができます。それを使って何をするか注意してください！あなたのキーが侵害された可能性があると思われる場合は、すぐにそれをクリアまたは再作成します。",
   "api_key_copied": "APIキーがクリップボードにコピーされました。",
   "api_key_forum_links": "Intervals.icuを呼び出すためのキーの使い方や、利用可能なエンドポイントについての詳細は、 <a href=\"https://forum.intervals.icu/t/api-access-to-intervals-icu/609\" target=\"_blank\">このフォーラムの投稿</a> をご覧ください。",

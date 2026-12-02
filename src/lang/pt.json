@@ -301,6 +301,7 @@
   "Any manual interval edits will be undone": "Qualquer edição manual de intervalos será desfeita",
   "API Key": "Chave API",
   "API Terms": "Termos da API",
+  "api_key_accept_api_terms": "Aceite os {link} para ver ou gerar a sua chave de API.",
   "api_key_blurb": "A sua chave API permite que outras aplicações acedam aos seus dados do Intervals.icu. Tenha cuidado com o que faz com ela! Se suspeitar que a sua chave foi comprometida, limpe-a ou regenere-a imediatamente.",
   "api_key_copied": "A chave API foi copiada para a área de transferência",
   "api_key_forum_links": "Por favor, consulte <a href=\"https://forum.intervals.icu/t/api-access-to-intervals-icu/609\" target=\"_blank\">esta publicação no fórum</a> para mais informações sobre como usar a chave para chamar o Intervals.icu e os endpoints disponíveis.",

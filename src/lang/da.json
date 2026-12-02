@@ -301,6 +301,7 @@
   "Any manual interval edits will be undone": "Eventuelle manuelle intervalredigeringer fortrydes",
   "API Key": "API nøgle",
   "API Terms": "API-vilkår",
+  "api_key_accept_api_terms": "Accepter venligst {link} for at se eller generere din API-nøgle.",
   "api_key_blurb": "Din API-nøgle giver andre applikationer adgang til dine Intervals.icu-data. Vær forsigtig med, hvad du gør med den! Hvis du mistænker, at din nøgle kan være kompromitteret, skal du straks slette eller generere den på ny.",
   "api_key_copied": "API-nøglen er kopieret til udklipsholderen",
   "api_key_forum_links": "Se venligst <a href=\"https://forum.intervals.icu/t/api-access-to-intervals-icu/609\" target=\"_blank\">dette forumindlæg</a> for mere information om, hvordan du bruger nøglen til at kalde Intervals.icu og tilgængelige endpoints.",
