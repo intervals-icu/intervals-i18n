@@ -913,6 +913,7 @@
   "Coros": "Coros",
   "COROS_text": "Coros",
   "COROS_title": "Coros-kellot ja muut laitteet",
+  "coros_workout_deleted": "Harjoitus poistettiin Corosista eikä sitä voi lähettää uudelleen, kopioi se lähettääksesi uuden",
   "Count": "Laskuri",
   "Country": "Maa",
   "course_upload_hint": "Lisää tapahtumaan reittejä FIT-, GPX- tai TCX-tiedostoina, niin saat kartat, korkeusprofiilin ja sääennusteet!",

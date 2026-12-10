@@ -913,6 +913,7 @@
   "Coros": "Coros",
   "COROS_text": "Coros",
   "COROS_title": "Ceasuri și alte dispozitive Coros",
+  "coros_workout_deleted": "Antrenamentul a fost șters în Coros și nu poate fi trimis din nou, copiază-l pentru a trimite unul nou",
   "Count": "Numarare",
   "Country": "Țară",
   "course_upload_hint": "Încarcă fișiere FIT, GPX sau TCX pentru a adăuga trasee la eveniment cu hărți, profil de altitudine și prognoze meteo!",

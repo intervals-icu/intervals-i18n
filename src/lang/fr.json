@@ -913,6 +913,7 @@
   "Coros": "Coros",
   "COROS_text": "Coros",
   "COROS_title": "Montres et autres appareils Coros",
+  "coros_workout_deleted": "L'entraînement a été supprimé sur Coros et ne peut pas être renvoyé, copiez-le pour en envoyer un nouveau",
   "Count": "Nombre",
   "Country": "Pays",
   "course_upload_hint": "Téléchargez des fichiers FIT, GPX ou TCX pour ajouter des parcours avec cartes, profil d'altitude et prévisions météorologiques à l'événement !",

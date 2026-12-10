@@ -913,6 +913,7 @@
   "Coros": "Coros",
   "COROS_text": "Coros",
   "COROS_title": "Coros ure in druge naprave",
+  "coros_workout_deleted": "Vadba je bila izbrisana v Coros in je ni mogoče znova poslati, kopirajte jo, da pošljete novo",
   "Count": "Štejte",
   "Country": "Država",
   "course_upload_hint": "Naložite datoteke FIT, GPX ali TCX, da dodate proge na dogodek z zemljevidi, profilom višinske razlike in vremenskimi napovedmi!",

@@ -913,6 +913,7 @@
   "Coros": "Coros",
   "COROS_text": "Coros",
   "COROS_title": "Hodinky Coros a další zařízení",
+  "coros_workout_deleted": "Trénink byl na Coros smazán a nelze jej odeslat znovu, zkopírujte jej a odešlete jako nový",
   "Count": "Spočítat",
   "Country": "Země",
   "course_upload_hint": "Nahrajte soubory FIT, GPX nebo TCX pro přidání tratí do akce s mapami, profilem nadmořské výšky a předpovědí počasí!",

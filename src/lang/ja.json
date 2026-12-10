@@ -913,6 +913,7 @@
   "Coros": "Coros",
   "COROS_text": "Coros",
   "COROS_title": "コロスウォッチやその他のデバイス",
+  "coros_workout_deleted": "このワークアウトはCorosで削除されたため再送信できません。コピーして新しいワークアウトとして送信してください",
   "Count": "回数",
   "Country": "国",
   "course_upload_hint": "FIT、GPX、またはTCXファイルをアップロードして、地図、標高プロファイル、天気予報付きのコースをイベントに追加する！",

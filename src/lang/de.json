@@ -913,6 +913,7 @@
   "Coros": "Coros",
   "COROS_text": "Coros",
   "COROS_title": "Coros-Uhren und andere Geräte",
+  "coros_workout_deleted": "Das Training wurde bei Coros gelöscht und kann nicht erneut gesendet werden. Kopiere es, um ein neues zu senden",
   "Count": "Anzahl",
   "Country": "Land",
   "course_upload_hint": "Laden Sie FIT-, GPX- oder TCX-Dateien hoch, um Strecken mit Karten, Höhenprofil und Wettervorhersagen zum Event hinzuzufügen!",

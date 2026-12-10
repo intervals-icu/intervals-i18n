@@ -913,6 +913,7 @@
   "Coros": "Coros",
   "COROS_text": "Coros",
   "COROS_title": "Coros saatleri ve diğer cihazlar",
+  "coros_workout_deleted": "Antrenman Coros'ta silindi ve tekrar gönderilemez, yeni bir tane göndermek için kopyalayın",
   "Count": "Sayı",
   "Country": "Ülke",
   "course_upload_hint": "Haritalar, yükselti profili ve hava durumu tahminleri ile etkinliğe parkurlar eklemek için FIT, GPX veya TCX dosyalarını yükleyin!",

@@ -913,6 +913,7 @@
   "Coros": "Coros",
   "COROS_text": "Coros",
   "COROS_title": "Coros órák és egyéb eszközök",
+  "coros_workout_deleted": "Az edzést törölték a Coros-ban, és nem küldhető el újra, másold le, hogy újat küldj",
   "Count": "Számolás",
   "Country": "Ország",
   "course_upload_hint": "Töltsön fel FIT, GPX vagy TCX fájlokat az eseményhez útvonalak hozzáadásához térképekkel, magassági profillal és időjárás-előrejelzésekkel!",

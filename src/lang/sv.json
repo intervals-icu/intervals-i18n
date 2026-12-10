@@ -913,6 +913,7 @@
   "Coros": "Coros",
   "COROS_text": "Coros",
   "COROS_title": "Coros-klockor och andra enheter",
+  "coros_workout_deleted": "Passet raderades på Coros och kan inte skickas igen, kopiera det för att skicka ett nytt",
   "Count": "Antal",
   "Country": "Land",
   "course_upload_hint": "Ladda upp FIT-, GPX- eller TCX-filer för att lägga till banor i tävlingen med kartor, höjdprofil och väderprognoser!",

@@ -913,6 +913,7 @@
   "Coros": "Coros",
   "COROS_text": "Coros",
   "COROS_title": "Coros 手表及其他设备",
+  "coros_workout_deleted": "该训练已在 Coros 上删除，无法再次发送，请复制后发送新的训练",
   "Count": "计数",
   "Country": "国家",
   "course_upload_hint": "上传 FIT、GPX 或 TCX 文件，将带有地图、海拔剖面和天气预报的路线添加到赛事中！",
