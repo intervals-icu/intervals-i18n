@@ -1460,7 +1460,7 @@
   "ftp_est_min_secs": "O FTP estimado é calculado posicionando você em uma curva de potência usando um único esforço máximo de entre 180 segundos e 30 minutos. Se sua potência anaeróbica (duração curta) for muito boa, pode ser melhor usar durações mais longas para evitar superestimar seu FTP.",
   "ftp_up_0": "Seu FTP estimado aumentou em {0}w para {1}w!",
   "ftp_up_from_ui": "FTP +{delta} para {value}w de {time} a {watts}w",
-  "ftp_up_ui": "FTP +{delta} para {{value}}w",
+  "ftp_up_ui": "FTP +{delta} para {value}w",
   "Full": "Completo",
   "Full activity data has not yet been downloaded from Strava": "Os dados completos da atividade ainda não foram baixados do Strava",
   "full_strava_history": "Baixe todo o histórico do Strava da API (limitado a 3 meses para usuários gratuitos)",

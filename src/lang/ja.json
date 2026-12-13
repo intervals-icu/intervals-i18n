@@ -1460,7 +1460,7 @@
   "ftp_est_min_secs": "推定FTPは、180秒～30分間の限界強度の運動データを用いて、パワーカーブ上に配置することで算出されます。嫌気性（短時間）パワーが非常に優れている場合はeFTPが過大な値に推定される場合がありますので、長時間の設定で使用することをおすすめします。",
   "ftp_up_0": "推定FTPが{0}W上がり{1}Wになりました！",
   "ftp_up_from_ui": "FTP {time} {watts}w により +{delta} 上がり {value}w",
-  "ftp_up_ui": "FTP +{delta} 上がり {{value}}w",
+  "ftp_up_ui": "FTP +{delta} 上がり {value}w",
   "Full": "一杯",
   "Full activity data has not yet been downloaded from Strava": "アクティビティ全体はまだStravaからダウンロードされていません",
   "full_strava_history": "APIからStravaの全履歴をダウンロード(無料ユーザーは3か月に制限)",

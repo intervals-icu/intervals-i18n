@@ -1460,7 +1460,7 @@
   "ftp_est_min_secs": "Uppskattad FTP beräknas genom att du placeras på en effektkurva utifrån en enda maximal ansträngning på mellan 180 sekunder och 30 minuter. Om din anaeroba (korta) effekt är mycket bra kan du vilja använda längre tider för att inte överskatta din FTP.",
   "ftp_up_0": "Din uppskattade FTP har ökat med {0} W till {1} W!",
   "ftp_up_from_ui": "FTP +{delta} till {value} W från {time} på {watts} W ",
-  "ftp_up_ui": "FTP +{delta} till {{value}} W",
+  "ftp_up_ui": "FTP +{delta} till {value} W",
   "Full": "Full",
   "Full activity data has not yet been downloaded from Strava": "Fullständiga aktivitetsdata har ännu inte hämtats från Strava",
   "full_strava_history": "Hämta hela Strava-historiken via API:t (begränsat till 3 månader för gratisanvändare)",

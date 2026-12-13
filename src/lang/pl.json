@@ -1460,7 +1460,7 @@
   "ftp_est_min_secs": "Szacunkowe FTP jest obliczane poprzez umieszczenie użytkownika na krzywej mocy przy użyciu pojedynczego maksymalnego wysiłku trwającego od 180 sekund do 30 minut. Jeśli Twoja moc beztlenowa (krótki czas trwania) jest bardzo dobra, możesz chcieć użyć dłuższych czasów trwania, aby uniknąć przeszacowania Twojego FTP.",
   "ftp_up_0": "Twoje szacunkowe FTP wzrosło o {0}w do {1}w!",
   "ftp_up_from_ui": "FTP +{delta} do {value}w od {time} w {watts}w",
-  "ftp_up_ui": "FTP +{delta} do {{value}}z",
+  "ftp_up_ui": "FTP +{delta} do {value}z",
   "Full": "Pełny",
   "Full activity data has not yet been downloaded from Strava": "Pełne dane dotyczące aktywności nie zostały jeszcze pobrane ze Strava",
   "full_strava_history": "Pobierz pełną historię Strava z API (ograniczone do 3 miesięcy dla użytkowników darmowych)",

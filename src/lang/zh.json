@@ -1460,7 +1460,7 @@
   "ftp_est_min_secs": "估算FTP的方法是根据一次持续时间为 180 秒至 30 分钟的全力输出，在功率曲线上估算你的FTP。如果你的无氧（短时）功率很强，可以选择更长的持续时间，以避免高估FTP。",
   "ftp_up_0": "你的估计FTP增加了{0}W，现在为{1}W!",
   "ftp_up_from_ui": "FTP +{delta}w 至 {value}w，基于 {time} {watts}w",
-  "ftp_up_ui": "FTP +{delta} 至 {{value}}w",
+  "ftp_up_ui": "FTP +{delta} 至 {value}w",
   "Full": "完整",
   "Full activity data has not yet been downloaded from Strava": "尚未从Strava下载全部活动数据",
   "full_strava_history": "从API下载完整的Strava历史记录（免费用户限制为3个月）",

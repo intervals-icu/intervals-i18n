@@ -1460,7 +1460,7 @@
   "ftp_est_min_secs": "eFTP wordt geschat door je prestatie op een gekende vermogen-curve te plaatsen aan de hand van één enkele maximale inspanning tussen 180 seconden en 30 minuten lang. Als je anaërobe (korte duur) vermogen erg goed is, wil je misschien enkel langere intervallen gebruiken om te voorkomen dat je eFTP te hoog wordt ingeschat.",
   "ftp_up_0": "Je geschatte eFTP is gestegen met {0}w tot {1}w!",
   "ftp_up_from_ui": "FTP +{delta} naar {value}w van {time} bij {watts}w",
-  "ftp_up_ui": "FTP +{delta} tot {{value}}w",
+  "ftp_up_ui": "FTP +{delta} tot {value}w",
   "Full": "Volledig",
   "Full activity data has not yet been downloaded from Strava": "Activiteit-data is nog niet volledig gedownload van Strava",
   "full_strava_history": "Download volledige Strava-geschiedenis van de API (beperkt tot 3 maanden voor gratis gebruikers)",

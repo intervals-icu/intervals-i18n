@@ -1460,7 +1460,7 @@
   "ftp_est_min_secs": "Tahmini FTP, seni güç eğrisine yerleştirerek 180 saniye ile 30 dakika arasında tek bir maksimum efor kullanılarak hesaplanır. Kısa süreli anaerobik gücün çok iyiyse tahmini FTP’nin çok yüksek çıkmaması için daha uzun süreler kullanmak isteyebilirsin.",
   "ftp_up_0": "Tahmini FTP’in {0}w artarak {1}w oldu!",
   "ftp_up_from_ui": "FTP +{delta} ? {value}w ({time} süresinde {watts}w)",
-  "ftp_up_ui": "FTP +{delta} ? {{value}}w",
+  "ftp_up_ui": "FTP +{delta} ? {value}w",
   "Full": "Tam",
   "Full activity data has not yet been downloaded from Strava": "Strava’dan tüm aktivite verisi henüz indirilmedi",
   "full_strava_history": "API’den tüm Strava geçmişini indir (ücretsiz kullanıcılar için 3 ay ile sınırlı)",

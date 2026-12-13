@@ -1460,7 +1460,7 @@
   "ftp_est_min_secs": "Estimeret FTP beregnes ved at placere dig på en effektkurve med en enkelt maksimal indsats på mellem 180 sekunder og 30 minutter. Hvis din anaerobe (kortvarige) effekt er meget god, vil du måske bruge længere varigheder for at undgå at overvurdere din FTP.",
   "ftp_up_0": "Din estimerede FTP er steget med {0}w til {1}w!",
   "ftp_up_from_ui": "FTP +{delta} til {value}w fra {time} ved {watt}w",
-  "ftp_up_ui": "FTP +{delta} til {{value}}w",
+  "ftp_up_ui": "FTP +{delta} til {value}w",
   "Full": "Fuldt",
   "Full activity data has not yet been downloaded from Strava": "Fuld aktivitetsdata er endnu ikke blevet downloadet fra Strava",
   "full_strava_history": "Download hele Strava-historikken fra API'en (begrænset til 3 måneder for gratis brugere)",

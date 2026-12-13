@@ -1460,7 +1460,7 @@
   "ftp_est_min_secs": "Arvioitu FTP lasketaan sijoittamalla sinut teho-käyrälle käyttämällä yhtä maksimiponnistusta, jonka kesto on 180 sekunnista 30 minuuttiin. Jos anaerobinen (lyhyen keston) tehosi on erittäin hyvä, saatat haluta käyttää pidempiä kestoja välttääksesi FTP:n yliarvioinnin.",
   "ftp_up_0": "Arvioitu FTP:si on kasvanut {0}w:lla arvoon {1}w!",
   "ftp_up_from_ui": "FTP +{delta} arvoon {value}w ajalta {time} teholla {watts}w ",
-  "ftp_up_ui": "FTP +{delta} arvoon {{value}}w",
+  "ftp_up_ui": "FTP +{delta} arvoon {value}w",
   "Full": "Täysi",
   "Full activity data has not yet been downloaded from Strava": "Koko aktiivisuustietoa ei ole vielä ladattu Stravasta",
   "full_strava_history": "Lataa koko Strava-historia API:sta (rajoitettu 3 kuukauteen ilmaisille käyttäjille)",

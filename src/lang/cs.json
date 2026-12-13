@@ -1460,7 +1460,7 @@
   "ftp_est_min_secs": "Odhadovaný FTP se vypočítá tak, že vás umístí na výkonovou křivku s použitím jediného maximálního úsilí mezi 180 sekundami a 30 minutami. Pokud je váš anaerobní (krátkodobý) výkon velmi dobrý, možná budete chtít použít delší trvání, abyste se vyhnuli nadměrnému odhadu vašeho FTP.",
   "ftp_up_0": "Váš odhadovaný FTP se zvýšil o {0}w na {1}w!",
   "ftp_up_from_ui": "FTP +{delta} na {value}w od {time} v {watts}w",
-  "ftp_up_ui": "FTP +{delta} až {{value}}w",
+  "ftp_up_ui": "FTP +{delta} až {value}w",
   "Full": "Úplný",
   "Full activity data has not yet been downloaded from Strava": "Data o plné aktivitě ještě nebyla stažena ze Stravy",
   "full_strava_history": "Stáhněte si celou historii Strava z API (omezeno na 3 měsíce pro bezplatné uživatele)",
