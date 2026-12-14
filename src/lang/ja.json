@@ -1761,6 +1761,7 @@
   "Include commutes": "通勤・通学も表示",
   "Include default columns": "デフォルトの列を含める",
   "Include fitness in CSV": "フィットネス値をCSVに含める",
+  "Include only Intervals.icu events": "Intervals.icuのイベントのみを含める",
   "Include planned in current week": "当週に予定されているものを含む",
   "Include workout descriptions": "ワークアウトの説明を含む",
   "incorrect_password": "パスワードが違います",

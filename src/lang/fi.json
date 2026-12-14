@@ -1761,6 +1761,7 @@
   "Include commutes": "Sisällytä työmatkat",
   "Include default columns": "Sisällytä oletussarakkeet",
   "Include fitness in CSV": "Sisällytä kunto CSV-tiedostoon",
+  "Include only Intervals.icu events": "Sisällytä vain Intervals.icu-tapahtumat",
   "Include planned in current week": "Sisällytä suunnitellut tämän viikon aikana",
   "Include workout descriptions": "Sisällytä harjoitusten kuvaukset",
   "incorrect_password": "Väärä salasana",

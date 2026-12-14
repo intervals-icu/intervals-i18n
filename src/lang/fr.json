@@ -1761,6 +1761,7 @@
   "Include commutes": "Inclure les trajets domicile-travail",
   "Include default columns": "Inclure les colonnes par défaut",
   "Include fitness in CSV": "Inclure la condition physique dans le CSV",
+  "Include only Intervals.icu events": "Inclure uniquement les événements Intervals.icu",
   "Include planned in current week": "Inclure le prévu de cette semaine",
   "Include workout descriptions": "Inclure des descriptions de séances d'entraînement",
   "incorrect_password": "Mot de passe incorrect",
