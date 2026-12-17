@@ -2333,6 +2333,8 @@
   "Overview": "Genel Bakış",
   "Ovulating": "Yumurtlama",
   "ovulating_title": "Adet döngüsü ovülasyon günleri",
+  "Own layout on this device type": "Bu cihaz türü için ayrı düzen",
+  "own_layout_blurb": "Sayfa düzenleri ve seçenekleri telefonunuzda, tabletinizde ve bilgisayarınızda aynıdır. Bu cihaz türünde ayrı bir düzen kullanmak için bunu açın. Daha önceki kendi düzeni geri gelir.",
   "owned_app_status_change": "OAuth uygulamanız {0} {1} durumu {2} olarak, bunu /settings/apps içinde arayın",
   "Oxidative energy system contribution": "Oksidatif enerji sistemi katkısı",
   "P/HR": "P/HR",

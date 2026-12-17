@@ -2333,6 +2333,8 @@
   "Overview": "Visão Geral",
   "Ovulating": "Ovulando",
   "ovulating_title": "Dias de ovulação do ciclo menstrual",
+  "Own layout on this device type": "Layout próprio para este tipo de dispositivo",
+  "own_layout_blurb": "Os layouts e opções das páginas são iguais no celular, tablet e computador. Ative isto para manter um layout separado neste tipo de dispositivo. O layout próprio que ele tinha antes volta.",
   "owned_app_status_change": "O status do seu app OAuth {0} {1} é {2}, procure por ele em /settings/apps",
   "Oxidative energy system contribution": "Contribuição do sistema de energia oxidativa",
   "P/HR": "P/FC",

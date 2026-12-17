@@ -2333,6 +2333,8 @@
   "Overview": "概观",
   "Ovulating": "排卵期",
   "ovulating_title": "月经周期排卵日",
+  "Own layout on this device type": "此设备类型使用独立布局",
+  "own_layout_blurb": "页面布局和选项在手机、平板和电脑上相同。开启后，此类设备将使用独立布局。之前的独立布局会恢复。",
   "owned_app_status_change": "您的OAuth应用程序 {0} {1} 状态为 {2}，请在/settings/apps 中查找",
   "Oxidative energy system contribution": "氧化能量系统贡献",
   "P/HR": "P/HR",

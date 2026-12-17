@@ -2333,6 +2333,8 @@
   "Overview": "Ikhtisar",
   "Ovulating": "Berovulasi",
   "ovulating_title": "Hari ovulasi siklus menstruasi",
+  "Own layout on this device type": "Tata letak sendiri untuk jenis perangkat ini",
+  "own_layout_blurb": "Tata letak dan opsi halaman sama di ponsel, tablet, dan komputer Anda. Aktifkan ini untuk memakai tata letak terpisah di jenis perangkat ini. Tata letak sendiri yang dimilikinya sebelumnya akan kembali.",
   "owned_app_status_change": "Status aplikasi OAuth Anda {0} {1} adalah {2}, cari di /settings/apps",
   "Oxidative energy system contribution": "Kontribusi sistem energi oksidatif",
   "P/HR": "P/HR",
