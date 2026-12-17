@@ -2333,6 +2333,8 @@
   "Overview": "Oversigt",
   "Ovulating": "Ægløsning",
   "ovulating_title": "Menstruationscyklus ægløsningsdage",
+  "Own layout on this device type": "Eget layout til denne enhedstype",
+  "own_layout_blurb": "Sidelayout og indstillinger er de samme på din telefon, tablet og computer. Slå dette til for at have et separat layout på denne type enhed. Et eget layout, den havde før, kommer tilbage.",
   "owned_app_status_change": "Din OAuth-app {0} {1} status er {2}, find den i /settings/apps",
   "Oxidative energy system contribution": "Oxidativt energisystem bidrag",
   "P/HR": "P/HR",

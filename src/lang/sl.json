@@ -2333,6 +2333,8 @@
   "Overview": "Pregled",
   "Ovulating": "Ovuliranje",
   "ovulating_title": "Dnevi ovulacije menstrualnega cikla",
+  "Own layout on this device type": "Lastna postavitev za to vrsto naprave",
+  "own_layout_blurb": "Postavitve in možnosti strani so enake na telefonu, tablici in računalniku. Vklopite, če želite ločeno postavitev na tej vrsti naprave. Lastna postavitev, ki jo je imela prej, se povrne.",
   "owned_app_status_change": "Status vašega OAuth aplikacije {0} {1} je {2}, poiščite jo v /settings/apps",
   "Oxidative energy system contribution": "Prispevek oksidacijskega energetskega sistema",
   "P/HR": "P/HR",

@@ -2333,6 +2333,8 @@
   "Overview": "Prezentare generală",
   "Ovulating": "Ovulație",
   "ovulating_title": "Zilele de ovulație ale ciclului menstrual",
+  "Own layout on this device type": "Aspect propriu pentru acest tip de dispozitiv",
+  "own_layout_blurb": "Aspectul și opțiunile paginilor sunt aceleași pe telefon, tabletă și computer. Activează aceasta pentru a păstra un aspect separat pe acest tip de dispozitiv. Aspectul propriu pe care îl avea înainte revine.",
   "owned_app_status_change": "Starea aplicației tale OAuth {0} {1} este {2}, o poți găsi în /settings/apps",
   "Oxidative energy system contribution": "Contribuția sistemului energetic oxidativ",
   "P/HR": "P/HR",
