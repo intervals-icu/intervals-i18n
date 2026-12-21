@@ -641,6 +641,8 @@
   "Calories burned": "Elégetett kalória",
   "Calories burned ": "Elégetett kalória",
   "Calories consumed": "Bevitt kalória",
+  "Camera access is off": "A kamera-hozzáférés ki van kapcsolva",
+  "camera_access_off_blurb": "Fényképezéshez engedélyezd a Beállításokban, hogy az Intervals.icu használhassa a kamerát.",
   "Can I coach you?": "Edzhetlek?",
   "Can I follow you?": "Követhetlek?",
   "Can Train Sports": "Edzhető sportok",

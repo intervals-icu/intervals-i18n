@@ -641,6 +641,8 @@
   "Calories burned": "소모 칼로리",
   "Calories burned ": "소모 칼로리 ",
   "Calories consumed": "섭취 칼로리",
+  "Camera access is off": "카메라 접근이 꺼져 있습니다",
+  "camera_access_off_blurb": "사진을 찍으려면 설정에서 Intervals.icu의 카메라 사용을 허용하세요.",
   "Can I coach you?": "코칭을 제안해도 될까요?",
   "Can I follow you?": "팔로우해도 될까요?",
   "Can Train Sports": "훈련 가능 스포츠",

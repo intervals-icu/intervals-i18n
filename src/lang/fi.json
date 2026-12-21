@@ -641,6 +641,8 @@
   "Calories burned": "Poltetut kalorit",
   "Calories burned ": "Poltetut kalorit",
   "Calories consumed": "Kulutetut kalorit",
+  "Camera access is off": "Kameran käyttö on estetty",
+  "camera_access_off_blurb": "Salli Intervals.icu:n käyttää kameraa Asetuksissa, jotta voit ottaa kuvia.",
   "Can I coach you?": "Voinko valmentaa sinua?",
   "Can I follow you?": "Voinko seurata sinua?",
   "Can Train Sports": "Voi harjoitella lajeja",

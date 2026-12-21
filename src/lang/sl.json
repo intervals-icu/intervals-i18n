@@ -641,6 +641,8 @@
   "Calories burned": "Porabljene kalorije",
   "Calories burned ": "Porabljene kalorije ",
   "Calories consumed": "Zaužite kalorije",
+  "Camera access is off": "Dostop do kamere je izklopljen",
+  "camera_access_off_blurb": "Če želite fotografirati, v Nastavitvah dovolite aplikaciji Intervals.icu uporabo kamere.",
   "Can I coach you?": "Te lahko treniram?",
   "Can I follow you?": "Vam lahko sledim?",
   "Can Train Sports": "Lahko trenira športe",
