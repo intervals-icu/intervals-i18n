@@ -641,6 +641,8 @@
   "Calories burned": "燃烧的卡路里",
   "Calories burned ": "燃烧的卡路里",
   "Calories consumed": "消耗的卡路里",
+  "Camera access is off": "相机访问已关闭",
+  "camera_access_off_blurb": "请在“设置”中允许 Intervals.icu 使用相机以拍摄照片。",
   "Can I coach you?": "我可以辅导你吗？",
   "Can I follow you?": "我可以关注你？",
   "Can Train Sports": "可训练的运动",

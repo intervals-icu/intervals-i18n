@@ -641,6 +641,8 @@
   "Calories burned": "消費カロリー",
   "Calories burned ": "消費カロリー ",
   "Calories consumed": "摂取カロリー",
+  "Camera access is off": "カメラへのアクセスがオフです",
+  "camera_access_off_blurb": "写真を撮るには、「設定」でIntervals.icuにカメラの使用を許可してください。",
   "Can I coach you?": "コーチングしてもいいですか？",
   "Can I follow you?": "フォローしてもよろしいですか？",
   "Can Train Sports": "スポーツのトレーニングができる",
