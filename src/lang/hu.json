@@ -2340,6 +2340,8 @@
   "Overview": "ÁTTEKINTÉS",
   "Ovulating": "Ovuláció",
   "ovulating_title": "Menstruációs ciklus ovulációs napjai",
+  "Own layout on this device type": "Saját elrendezés ehhez az eszköztípushoz",
+  "own_layout_blurb": "Az oldalak elrendezése és beállításai azonosak a telefonon, táblagépen és számítógépen. Kapcsold be, ha ennek az eszköztípusnak külön elrendezést szeretnél. A korábbi saját elrendezése visszaáll.",
   "owned_app_status_change": "Az OAuth alkalmazásod {0} {1} állapota {2}, keresd a /settings/apps alatt",
   "Oxidative energy system contribution": "Oxidatív energia rendszer hozzájárulás",
   "P/HR": "P/Pulzus",

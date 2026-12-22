@@ -2340,6 +2340,8 @@
   "Overview": "Panoramica",
   "Ovulating": "ovulazione",
   "ovulating_title": "Giorni di ovulazione del ciclo mestruale",
+  "Own layout on this device type": "Layout proprio per questo tipo di dispositivo",
+  "own_layout_blurb": "I layout e le opzioni delle pagine sono uguali su telefono, tablet e computer. Attiva questa opzione per avere un layout separato su questo tipo di dispositivo. Il layout proprio che aveva prima viene ripristinato.",
   "owned_app_status_change": "Lo stato della tua app OAuth {0} {1} è {2}, cercala in /settings/apps",
   "Oxidative energy system contribution": "Contributo del sistema energetico ossidativo",
   "P/HR": "P/FC",

@@ -2340,6 +2340,8 @@
   "Overview": "概要",
   "Ovulating": "排卵",
   "ovulating_title": "月経周期の排卵日",
+  "Own layout on this device type": "このデバイスの種類で別のレイアウト",
+  "own_layout_blurb": "ページのレイアウトとオプションはスマートフォン、タブレット、コンピューターで共通です。オンにすると、この種類のデバイスで別のレイアウトを使えます。以前の独自のレイアウトがあれば元に戻ります。",
   "owned_app_status_change": "OAuthアプリ {0} {1} のステータスは {2}です。/settings/apps で確認してください",
   "Oxidative energy system contribution": "酸化的エネルギーシステムの貢献",
   "P/HR": "P/HR",

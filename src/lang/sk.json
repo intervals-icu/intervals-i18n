@@ -2340,6 +2340,8 @@
   "Overview": "Prehľad",
   "Ovulating": "Ovulácia",
   "ovulating_title": "Dni ovulácie menštruačného cyklu",
+  "Own layout on this device type": "Vlastné rozloženie pre tento typ zariadenia",
+  "own_layout_blurb": "Rozloženia a možnosti stránok sú rovnaké na telefóne, tablete aj počítači. Zapnite, ak chcete mať na tomto type zariadenia samostatné rozloženie. Vlastné rozloženie, ktoré malo predtým, sa obnoví.",
   "owned_app_status_change": "Stav vašej OAuth aplikácie {0} {1} je {2}, nájdete ju v sekcii /nastavenia/aplikácie",
   "Oxidative energy system contribution": "Príspevok oxidačného energetického systému",
   "P/HR": "P/HR",

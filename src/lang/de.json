@@ -2340,6 +2340,8 @@
   "Overview": "Überblick",
   "Ovulating": "Ovulation",
   "ovulating_title": "Menstruationszyklus Ovulationstage",
+  "Own layout on this device type": "Eigenes Layout für diesen Gerätetyp",
+  "own_layout_blurb": "Seitenlayouts und Optionen sind auf Smartphone, Tablet und Computer gleich. Aktiviere dies, um auf diesem Gerätetyp ein eigenes Layout zu verwenden. Ein früheres eigenes Layout wird wiederhergestellt.",
   "owned_app_status_change": "Der Status Ihrer OAuth-App {0} {1} ist {2}, suchen Sie sie unter /settings/apps",
   "Oxidative energy system contribution": "Anteil des oxidativen Energiesystems",
   "P/HR": "P/HF",

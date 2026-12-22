@@ -2340,6 +2340,8 @@
   "Overview": "Yleiskatsaus",
   "Ovulating": "Ovulaatio",
   "ovulating_title": "Kuukautiskierron ovulaatiopäivät",
+  "Own layout on this device type": "Oma asettelu tälle laitetyypille",
+  "own_layout_blurb": "Sivujen asettelut ja valinnat ovat samat puhelimessa, tabletissa ja tietokoneessa. Kytke tämä päälle, jos haluat tälle laitetyypille erillisen asettelun. Sen aiempi oma asettelu palaa käyttöön.",
   "owned_app_status_change": "OAuth-sovelluksesi {0} {1} tila on {2}, etsi se kohdasta /settings/apps",
   "Oxidative energy system contribution": "Hapettava energiantuotantojärjestelmän osuus",
   "P/HR": "P/HR",

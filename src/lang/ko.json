@@ -2340,6 +2340,8 @@
   "Overview": "개요",
   "Ovulating": "배란기",
   "ovulating_title": "생리 주기 배란일",
+  "Own layout on this device type": "이 기기 유형의 별도 레이아웃",
+  "own_layout_blurb": "페이지 레이아웃과 옵션은 휴대폰, 태블릿, 컴퓨터에서 동일합니다. 이 유형의 기기에서 별도 레이아웃을 사용하려면 켜세요. 이전에 있던 자체 레이아웃이 복원됩니다.",
   "owned_app_status_change": "OAuth 앱 {0} {1}의 상태가 {2}(으)로 변경되었습니다. /settings/apps에서 확인하세요",
   "Oxidative energy system contribution": "유산소(산화) 에너지 시스템 기여도",
   "P/HR": "P/HR",
