@@ -1494,6 +1494,7 @@
   "GARMIN_text": "Garmin",
   "GARMIN_title": "Relojes Garmin, ciclocomputadores y otros dispositivos",
   "garmin_upload_filters_blurb": "Añade filtros para seleccionar los entrenamientos planificados que se cargarán en Garmin Connect. Se cargan los entrenamientos de la semana siguiente.",
+  "garmin_workout_permission_warning": "Garmin Connect no acepta tus entrenamientos planificados porque Intervals.icu no tiene permiso para subirlos. Para solucionarlo, desconecta \"Cargar entrenamientos planificados\" de Garmin Connect, vuelve a conectarlo y permite todo en la página de Garmin.",
   "Gauge": "Indicador",
   "gauge_blurb": "El promedio móvil solo cuenta los días con una medición",
   "gauge_blurb_help": "Los gráficos de promedio móvil en la página de estado físico cuentan los días sin una medición como cero si esta casilla no está marcada. Si cambia esta configuración, debe volver a agregar los gráficos existentes en los gráficos personalizados para actualizarlos.",

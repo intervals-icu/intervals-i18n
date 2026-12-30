@@ -1494,6 +1494,7 @@
   "GARMIN_text": "Garmin",
   "GARMIN_title": "Garmin 手表、自行车电脑及其他设备",
   "garmin_upload_filters_blurb": "添加过滤器来选择哪些计划中的训练将被上传到Garmin Connect。将会上传下周的训练",
+  "garmin_workout_permission_warning": "Garmin Connect 未接受您的计划训练，因为 Intervals.icu 没有上传权限。要解决此问题，请断开“上传计划中的训练课程”与 Garmin Connect 的连接，然后重新连接，并在 Garmin 页面上允许所有权限。",
   "Gauge": "测量",
   "gauge_blurb": "移动平均线只计算有测量的天数",
   "gauge_blurb_help": "如果未勾选此框，健康度页面上的移动平均图将没有测量的天数计为零。如果更改此设置，则需要在自定义图表上重新添加现有图表以更新它们。",

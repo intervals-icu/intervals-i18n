@@ -1494,6 +1494,7 @@
   "GARMIN_text": "Garmin",
   "GARMIN_title": "Relógios Garmin, ciclocomputadores e outros dispositivos",
   "garmin_upload_filters_blurb": "Adicione filtros para selecionar quais treinos planejados serão carregados no Garmin Connect. Treinos para a próxima semana são carregados.",
+  "garmin_workout_permission_warning": "O Garmin Connect não está aceitando seus treinos planejados porque o Intervals.icu não tem permissão para enviá-los. Para corrigir, desconecte \"Carregar treinos planejados\" do Garmin Connect, conecte novamente e permita tudo na página da Garmin.",
   "Gauge": "Medidor",
   "gauge_blurb": "A média móvel só conta dias com uma medição",
   "gauge_blurb_help": "Gráficos de média móvel na página de condicionamento contam dias sem medição como zero se esta caixa não estiver marcada. Se alterar esta configuração, será necessário adicionar novamente os gráficos existentes para atualizá-los.",

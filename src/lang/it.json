@@ -1494,6 +1494,7 @@
   "GARMIN_text": "Garmin",
   "GARMIN_title": "Orologi Garmin, ciclocomputer e altri dispositivi",
   "garmin_upload_filters_blurb": "Aggiungere filtri per selezionare quali allenamenti pianificati saranno caricati su Garmin Connect. Gli allenamenti per la prossima settimana vengono caricati.",
+  "garmin_workout_permission_warning": "Garmin Connect non accetta i tuoi allenamenti pianificati perché Intervals.icu non ha il permesso di caricarli. Per risolvere, scollega \"Carica allenamenti pianificati\" da Garmin Connect, poi ricollegalo e consenti tutto nella pagina di Garmin.",
   "Gauge": "Misuratore",
   "gauge_blurb": "La media movimento conta solo i giorni con una misurazione",
   "gauge_blurb_help": "I grafici della media movimento sulla pagina fitness contano i giorni senza misurazioni come zero se questa casella non è spuntata. Se modifichi questa impostazione, devi aggiungere nuovamente i grafici esistenti sui grafici personalizzati per aggiornarli.",

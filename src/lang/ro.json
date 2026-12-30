@@ -1494,6 +1494,7 @@
   "GARMIN_text": "Garmin",
   "GARMIN_title": "Ceasuri Garmin, computere de ciclism și alte dispozitive",
   "garmin_upload_filters_blurb": "Adaugă filtre pentru a selecta antrenamentele planificate care vor fi încărcate în Garmin Connect. Antrenamentele pentru săptămâna viitoare sunt încărcate.",
+  "garmin_workout_permission_warning": "Garmin Connect nu acceptă antrenamentele planificate deoarece Intervals.icu nu are permisiunea de a le încărca. Pentru a remedia, deconectați „Încarcă antrenamentele planificate” de la Garmin Connect, apoi conectați din nou și permiteți totul pe pagina Garmin.",
   "Gauge": "Ecartament",
   "gauge_blurb": "Media mobilă numără doar zilele cu o măsurare",
   "gauge_blurb_help": "Graficele medii mobile de pe pagina de fitness numără zilele fără măsurare ca zero dacă această casetă nu este bifată. Dacă modificați această setare, trebuie să adăugați din nou diagramele existente pe diagrame personalizate pentru a le actualiza.",

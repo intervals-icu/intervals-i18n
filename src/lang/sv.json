@@ -1494,6 +1494,7 @@
   "GARMIN_text": "Garmin",
   "GARMIN_title": "Garmin-klockor, cykeldatorer och andra enheter",
   "garmin_upload_filters_blurb": "Lägg till filter för att välja vilka planerade pass som laddas upp till Garmin Connect. Pass för den kommande veckan laddas upp.",
+  "garmin_workout_permission_warning": "Garmin Connect tar inte emot dina planerade träningspass eftersom Intervals.icu inte har behörighet att ladda upp dem. Åtgärda detta genom att koppla bort \"Ladda upp planerade pass\" från Garmin Connect, anslut sedan igen och tillåt allt på Garmins sida.",
   "Gauge": "Mätare",
   "gauge_blurb": "Glidande medelvärde räknar bara dagar med mätning",
   "gauge_blurb_help": "Glidande medelvärden på konditionssidan räknar dagar utan mätning som noll om rutan inte är ikryssad. Om du ändrar inställningen måste du lägga till befintliga kurvor i egna diagram igen för att uppdatera dem.",

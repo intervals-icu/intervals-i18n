@@ -1494,6 +1494,7 @@
   "GARMIN_text": "Garmin",
   "GARMIN_title": "ガーミンウォッチ、サイクルコンピュータ、その他の機器",
   "garmin_upload_filters_blurb": "フィルタを追加して、どのワークアウト計画をGarmin Connectにアップロードするかを選択しましょう。",
+  "garmin_workout_permission_warning": "Intervals.icu にアップロードの権限がないため、Garmin Connect が計画されたワークアウトを受け付けていません。解決するには、Garmin Connect から「予定済みワークアウトをアップロード」の接続を解除し、再度接続して、Garmin のページですべてを許可してください。",
   "Gauge": "ゲージ",
   "gauge_blurb": "移動平均は計測データがある日数のみカウントする",
   "gauge_blurb_help": "フィットネスページの移動平均グラフは、このボックスにチェックが入っていない場合は、計測データがない日をゼロとみなして計算します。この設定を変更した場合、既存のカスタムチャートのプロットを追加しなおして更新する必要があります。",

@@ -1494,6 +1494,7 @@
   "GARMIN_text": "Garmin",
   "GARMIN_title": "Garmin ure, kolesarski računalniki in druge naprave",
   "garmin_upload_filters_blurb": "Dodajte filtre, da izberete, kateri načrtovani treningi bodo naloženi v Garmin Connect. Treningi za naslednji teden so naloženi.",
+  "garmin_workout_permission_warning": "Garmin Connect ne sprejema vaših načrtovanih treningov, ker Intervals.icu nima dovoljenja za njihovo nalaganje. Za odpravo prekinite povezavo »Naložite načrtovane treninge« z Garmin Connect, nato jo znova vzpostavite in na strani Garmin dovolite vse.",
   "Gauge": "merilec",
   "gauge_blurb": "Drseče povprečje šteje samo dneve z meritvijo",
   "gauge_blurb_help": "Grafi drsečega povprečja na strani o fitnesu štejejo dneve brez meritve kot nič, če to polje ni označeno. Če spremenite to nastavitev, morate znova dodati obstoječe risbe na grafikone po meri, da jih posodobite.",

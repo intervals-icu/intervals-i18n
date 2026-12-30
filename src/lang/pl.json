@@ -1494,6 +1494,7 @@
   "GARMIN_text": "Garmin",
   "GARMIN_title": "Zegarki Garmin, komputery rowerowe i inne urządzenia",
   "garmin_upload_filters_blurb": "Dodaj filtry, aby wybrać, które zaplanowane treningi zostaną przesłane do serwisu Garmin Connect. Treningi na następny tydzień są przesyłane.",
+  "garmin_workout_permission_warning": "Garmin Connect nie przyjmuje Twoich zaplanowanych treningów, ponieważ Intervals.icu nie ma uprawnień do ich przesyłania. Aby to naprawić, odłącz „Prześlij zaplanowane treningi” od Garmin Connect, a następnie połącz ponownie i zezwól na wszystko na stronie Garmin.",
   "Gauge": "Wskaźnik",
   "gauge_blurb": "Średnia ruchoma liczy tylko dni z pomiarem",
   "gauge_blurb_help": "Wykresy średniej ruchomej na stronie fitness liczą dni bez pomiaru jako zero, jeśli to pole nie jest zaznaczone. Jeśli zmienisz to ustawienie, musisz ponownie dodać istniejące wykresy na wykresach niestandardowych, aby je zaktualizować.",

@@ -1494,6 +1494,7 @@
   "GARMIN_text": "Garmin",
   "GARMIN_title": "Jam tangan Garmin, komputer sepeda, dan perangkat lainnya",
   "garmin_upload_filters_blurb": "Tambahkan filter untuk memilih latihan terencana mana yang akan diunggah ke Garmin Connect. Latihan untuk minggu berikut ini akan diunggah.",
+  "garmin_workout_permission_warning": "Garmin Connect tidak menerima latihan terencana Anda karena Intervals.icu tidak memiliki izin untuk mengunggahnya. Untuk memperbaikinya, putuskan \"Unggah latihan yang direncanakan\" dari Garmin Connect, lalu sambungkan kembali dan izinkan semuanya di halaman Garmin.",
   "Gauge": "Ukur",
   "gauge_blurb": "Rata-rata bergerak hanya menghitung hari dengan pengukuran",
   "gauge_blurb_help": "Plot rata-rata bergerak pada halaman kebugaran menghitung hari tanpa pengukuran sebagai nol jika kotak ini tidak dicentang. Jika Anda mengubah pengaturan ini, Anda perlu menambahkan kembali plot yang ada pada grafik khusus untuk memperbaruinya.",

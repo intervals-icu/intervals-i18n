@@ -1494,6 +1494,7 @@
   "GARMIN_text": "Garmin",
   "GARMIN_title": "Garmin-horloges, fietscomputers en andere apparaten",
   "garmin_upload_filters_blurb": "Voeg filters toe om te selecteren welke geplande workouts worden geüpload naar Garmin Connect. Workouts worden geüpload voor de komende week.",
+  "garmin_workout_permission_warning": "Garmin Connect accepteert je geplande trainingen niet omdat Intervals.icu geen toestemming heeft om ze te uploaden. Los dit op door \"Geplande workouts uploaden\" los te koppelen van Garmin Connect, het opnieuw te verbinden en alles toe te staan op de Garmin-pagina.",
   "Gauge": "Meter",
   "gauge_blurb": "Voortschrijdend gemiddelde houdt geen rekening met dagen zonder meting",
   "gauge_blurb_help": "Plots met voortschrijdend gemiddelde op de conditie-pagina tellen dagen zonder meting als nul als dit vakje niet is aangevinkt. Als je deze instelling wijzigt, moet je bestaande plots opnieuw toevoegen aan aangepaste grafieken om ze bij te werken.",

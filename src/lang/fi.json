@@ -1494,6 +1494,7 @@
   "GARMIN_text": "Garmin",
   "GARMIN_title": "Garmin-kellot, pyörätietokoneet ja muut laitteet",
   "garmin_upload_filters_blurb": "Lisää suodattimia valitaksesi, mitkä suunnitellut harjoitukset lähetetään Garmin Connectiin. Seuraavan viikon harjoitukset lähetetään.",
+  "garmin_workout_permission_warning": "Garmin Connect ei hyväksy suunniteltuja harjoituksiasi, koska Intervals.icu:lla ei ole lupaa ladata niitä. Korjaa tämä katkaisemalla \"Lähetä suunnitellut harjoitukset\" -yhteys Garmin Connectiin, yhdistämällä se uudelleen ja sallimalla kaikki Garminin sivulla.",
   "Gauge": "Mittari",
   "gauge_blurb": "Liukuva keskiarvo laskee vain mittauspäivät",
   "gauge_blurb_help": "Liukuvat keskiarvokaaviot kunto-sivulla laskevat mittaamattomat päivät nollaksi, jos tätä valintaruutua ei ole valittu. Jos muutat tätä asetusta, sinun täytyy lisätä olemassa olevat kaaviot uudelleen mukautettuihin kaavioihin päivittääksesi ne.",

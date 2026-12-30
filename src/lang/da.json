@@ -1494,6 +1494,7 @@
   "GARMIN_text": "Garmin",
   "GARMIN_title": "Garmin ure, cykelcomputere og andre enheder",
   "garmin_upload_filters_blurb": "Tilføj filtre for at vælge, hvilke planlagte træningspas der skal uploades til Garmin Connect. Træning for den næste uge er uploadet.",
+  "garmin_workout_permission_warning": "Garmin Connect accepterer ikke dine planlagte træninger, fordi Intervals.icu ikke har tilladelse til at uploade dem. For at løse dette skal du afbryde \"Upload planlagte træningspas\" fra Garmin Connect, oprette forbindelse igen og tillade alt på Garmin-siden.",
   "Gauge": "Måler",
   "gauge_blurb": "Glidende gennemsnit tæller kun dage med en måling",
   "gauge_blurb_help": "Flytende gennemsnitsplot på fitnesssiden tæller dage uden en måling som nul, hvis dette felt ikke er afkrydset. Hvis du ændrer denne indstilling, skal du tilføje eksisterende plots på brugerdefinerede diagrammer igen for at opdatere dem.",

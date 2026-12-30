@@ -1494,6 +1494,7 @@
   "GARMIN_text": "Garmin",
   "GARMIN_title": "Garmin saatleri, bisiklet bilgisayarları ve diğer cihazlar",
   "garmin_upload_filters_blurb": "Planlı antrenmanlarının Garmin Connect’e yüklenmesi için filtreler ekle. Önümüzdeki haftanın antrenmanları yüklenir.",
+  "garmin_workout_permission_warning": "Intervals.icu'nun yükleme izni olmadığı için Garmin Connect planlanan antrenmanlarınızı kabul etmiyor. Bunu düzeltmek için \"Planlı antrenmanları yükle\" bağlantısını Garmin Connect'ten kesin, ardından yeniden bağlayın ve Garmin sayfasında her şeye izin verin.",
   "Gauge": "Gösterge",
   "gauge_blurb": "Hareketli ortalama yalnızca ölçüm olan günleri sayar",
   "gauge_blurb_help": "Fitness sayfasındaki hareketli ortalama grafikleri, bu kutu işaretlenmezse ölçüm olmayan günleri sıfır olarak sayar. Bu ayarı değiştirirsen özel grafiklerde mevcut çizimleri yeniden eklemen gerekir.",

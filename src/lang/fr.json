@@ -1494,6 +1494,7 @@
   "GARMIN_text": "Garmin",
   "GARMIN_title": "Montres, compteurs de vélo et autres appareils Garmin",
   "garmin_upload_filters_blurb": "Ajoutez des filtres pour sélectionner les entraînements planifiés qui seront téléchargés sur Garmin Connect. Les entraînements de la semaine suivante sont téléchargés.",
+  "garmin_workout_permission_warning": "Garmin Connect n'accepte pas vos entraînements planifiés car Intervals.icu n'a pas l'autorisation de les envoyer. Pour corriger cela, déconnectez « Envoyer les entraînements planifiés depuis Intervals » de Garmin Connect, puis reconnectez-le et autorisez tout sur la page Garmin.",
   "Gauge": "Jauge",
   "gauge_blurb": "La moyenne mobile ne compte que les jours avec une mesure",
   "gauge_blurb_help": "Les tracés de moyenne mobile sur la page \"Condition physique\" comptent les jours sans mesure comme zéro si cette case n'est pas cochée. Si vous modifiez ce paramètre, vous devez rajouter des tracés existants sur les graphiques personnalisés pour les mettre à jour.",

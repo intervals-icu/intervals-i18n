@@ -1494,6 +1494,7 @@
   "GARMIN_text": "Garmin",
   "GARMIN_title": "Garmin-Uhren, Fahrradcomputer und andere Geräte",
   "garmin_upload_filters_blurb": "Füge Filter hinzu, um die geplanten Trainingseinheiten auszuwählen, die auf Garmin Connect hochgeladen werden sollen. Die Trainingseinheiten für die nächste Woche werden hochgeladen.",
+  "garmin_workout_permission_warning": "Garmin Connect nimmt deine geplanten Trainingseinheiten nicht an, weil Intervals.icu keine Berechtigung zum Hochladen hat. Um das zu beheben, trenne „Geplante Trainingseinheiten hochladen“ von Garmin Connect, verbinde es erneut und erlaube auf der Garmin-Seite alles.",
   "Gauge": "Spur",
   "gauge_blurb": "Der gleitende Durchschnitt zählt nur Tage mit einer Messung",
   "gauge_blurb_help": "Diagramme mit gleitendem Durchschnitt auf der Fitnessseite zählen Tage ohne Messung als Null, wenn dieses Kästchen nicht aktiviert ist. Wenn diese Einstellung geändert wird, müssen vorhandene Diagramme auf benutzerdefinierten Diagrammen erneut hinzugefügt werden, um sie zu aktualisieren.",

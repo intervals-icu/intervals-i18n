@@ -1494,6 +1494,7 @@
   "GARMIN_text": "Garmin",
   "GARMIN_title": "Garmin watches, cycle computers and other devices",
   "garmin_upload_filters_blurb": "Add filters to select which planned workouts will be uploaded to Garmin Connect. Workouts for the next week are uploaded.",
+  "garmin_workout_permission_warning": "Garmin Connect is not accepting your planned workouts because Intervals.icu does not have permission to upload them. To fix this, disconnect \"Upload planned workouts\" from Garmin Connect, then connect it again and allow everything on the Garmin page.",
   "Gauge": "Gauge",
   "gauge_blurb": "Moving average only counts days with a measurement",
   "gauge_blurb_help": "Moving average plots on the fitness page count days without a measurement as zero if this box is not ticked. If you change this setting you need to re-add existing plots on custom charts to update them.",

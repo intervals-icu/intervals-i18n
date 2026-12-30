@@ -1494,6 +1494,7 @@
   "GARMIN_text": "Garmin",
   "GARMIN_title": "Hodinky Garmin, cyklopočítače a další zařízení",
   "garmin_upload_filters_blurb": "Přidejte filtry a vyberte, která plánovaná cvičení budou nahrána do Garmin Connect. Nahrávají se tréninky na příští týden.",
+  "garmin_workout_permission_warning": "Garmin Connect nepřijímá vaše plánované tréninky, protože Intervals.icu nemá oprávnění je nahrávat. Chcete-li to opravit, odpojte „Nahrajte plánovaná cvičení“ od Garmin Connect, poté je znovu připojte a na stránce Garmin vše povolte.",
   "Gauge": "Měřidlo",
   "gauge_blurb": "Klouzavý průměr počítá pouze dny s měřením",
   "gauge_blurb_help": "Grafy klouzavého průměru na stránce fitness počítají dny bez měření jako nula, pokud toto políčko není zaškrtnuté. Pokud toto nastavení změníte, musíte znovu přidat existující grafy do vlastních grafů a aktualizovat je.",

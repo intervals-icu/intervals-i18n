@@ -1494,6 +1494,7 @@
   "GARMIN_text": "Garmin",
   "GARMIN_title": "Garmin órák, kerékpáros számítógépek és egyéb eszközök",
   "garmin_upload_filters_blurb": "Szűrők hozzáadásával kiválaszthatod, hogy mely tervezett edzéseket töltsd fel a Garmin Connect szolgáltatásba. A következő hét edzései feltöltésre kerülnek.",
+  "garmin_workout_permission_warning": "A Garmin Connect nem fogadja el a tervezett edzéseidet, mert az Intervals.icu nem rendelkezik engedéllyel a feltöltésükhöz. A javításhoz válaszd le a(z) „Tervezett edzések feltöltése” kapcsolatot a Garmin Connectről, majd csatlakoztasd újra, és engedélyezz mindent a Garmin oldalán.",
   "Gauge": "Nyomtáv",
   "gauge_blurb": "A mozgóátlag csak a napokat számolja a méréssel",
   "gauge_blurb_help": "A fitneszoldal mozgóátlagos diagramjai nullának számítják a mérés nélküli napokat, ha ez a négyzet nincs bejelölve. Ha módosítja ezt a beállítást, a frissítéshez újra hozzá kell adnia a meglévő diagramokat az egyéni diagramokhoz.",
